@@ -424,6 +424,39 @@ int main(){
     printf("%d", power(x, n));
 }*/
 /*game of craps*/
+/*This program creates a magic square, whose diagonals, columns and rows all have equal sum*/
+/*#include <stdio.h>
+int main(){
+    int n;
+    printf("enter the size of magic sqaure(odd number btw 1 & 99): ");
+    scanf("%d", &n);
+    int magic_sq[99][99] = {0}, i, j;
+    int row = 0 ;
+    int col = n / 2;
+    magic_sq[row][col] = 1;
+    for ( j = 2; j <= n * n; j++)
+        {
+            int n_row = (row == 0)? n - 1 : row - 1;
+            int n_col = (col == n - 1)? 0: col + 1;
+            if (magic_sq[n_row][n_col] !=0)
+            {
+                row = (row == n - 1)? 0: row + 1;
+            }
+            else
+            {row = n_row;
+            col = n_col;}
+            magic_sq[row][col] = j; 
+        }
+      for ( i = 0; i < n; i++)
+    {
+        for ( j = 0; j < n; j++)
+        {
+            printf("%4d ", magic_sq[i][j]);
+        }
+        printf("\n");
+    }
+}*/
+
 
 
     
