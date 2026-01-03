@@ -335,6 +335,7 @@ int main(){
     print_array(walk);
     return 0;
 }*/
+/*This program tests if two words are anagrams*/
 /*#include <stdio.h>
 #include <stdbool.h>
 #include <stdlib.h>
@@ -375,6 +376,7 @@ int main (){
     printf("The words are anagrams");
     return 0;
 }*/
+/*polynomial function*/
 /*#include <stdio.h>
 float x_val(float x);
 int main(){
