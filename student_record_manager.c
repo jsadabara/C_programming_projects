@@ -3,6 +3,7 @@
 #include <stdbool.h>
 #include <stdlib.h>
 #include <time.h>
+
 #define name_len 50
 #define max_no_of_record 50
 struct Student
